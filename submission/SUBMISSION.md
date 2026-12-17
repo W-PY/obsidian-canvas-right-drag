@@ -12,7 +12,7 @@ As of the current Obsidian developer docs ("Submit your plugin"), new plugins ar
 
 ## Legacy PR format (kept for reference only)
 
-Entry that would have been appended to `community-plugins.json` (replace `<GITHUB_USERNAME>`): see `community-plugins-entry.json`.
+Entry that would have been appended to `community-plugins.json` (repo `W-PY/obsidian-canvas-right-drag`): see `community-plugins-entry.json`.
 
 Legacy PR description checklist (from the old plugin PR template; the template files are no longer in the repo, only a chooser remains):
 
