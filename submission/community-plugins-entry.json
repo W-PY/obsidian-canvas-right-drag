@@ -1,0 +1,7 @@
+{
+  "id": "canvas-right-drag",
+  "name": "Canvas Right-Click Drag",
+  "author": "DrWPY",
+  "description": "Right-click and drag to pan the Canvas on macOS (Heptabase-style). A short right-click still opens the normal context menu.",
+  "repo": "<GITHUB_USERNAME>/canvas-right-drag"
+}

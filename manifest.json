@@ -1,0 +1,10 @@
+{
+	"id": "canvas-right-drag",
+	"name": "Canvas Right-Click Drag",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Right-click and drag to pan the Canvas on macOS (Heptabase-style). A short right-click still opens the normal context menu.",
+	"author": "DrWPY",
+	"authorUrl": "https://drwupy.com",
+	"isDesktopOnly": true
+}
